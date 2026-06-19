@@ -96,3 +96,11 @@ Clique duas vezes no ícone **File Transfer**. O servidor sobe automaticamente e
 > O endereço `arquivos.local` requer que o roteador esteja configurado para usar esta máquina como DNS primário. Consulte `dnsmasq.conf` para referência da configuração.
 >
 > Caso o DNS não esteja configurado, o servidor continua funcionando normalmente pelo IP direto: `http://<IP-da-máquina>:8000`. Para descobrir o IP da máquina, execute `hostname -I` no terminal.
+
+---
+
+## Sobre o desenvolvimento
+
+Este projeto foi desenvolvido com o auxílio do **Claude Code** (Anthropic), uma IA utilizada como ferramenta de apoio ao desenvolvimento. A proposta não foi apenas entregar um produto funcional, mas explorar um novo modelo de criação de software — onde o desenvolvedor conduz as decisões, define os requisitos e orienta o processo, enquanto a IA contribui com implementação, sugestões técnicas e resolução de problemas em tempo real.
+
+Essa abordagem foi adotada intencionalmente como forma de aprimorar habilidades na criação de projetos com o uso de inteligência artificial, entendendo seus limites, possibilidades e como integrá-la de forma produtiva ao fluxo de trabalho de um desenvolvedor.
