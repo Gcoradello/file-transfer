@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File Transfer</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <h1>File Transfer</h1>
+  <p class="subtitle">Envie arquivos para este servidor</p>
+
+  <div class="card">
+    <div class="drop-zone" id="drop-zone">
+      <input type="file" id="file-input" multiple>
+      <div class="drop-icon">📂</div>
+      <div class="drop-text">Arraste arquivos aqui ou <span>clique para selecionar</span></div>
+      <div id="file-name"></div>
+    </div>
+
+    <div class="progress-wrap" id="progress-wrap">
+      <div class="progress-bar-bg"><div class="progress-bar" id="progress-bar"></div></div>
+      <div class="progress-label" id="progress-label">0%</div>
+    </div>
+
+    <button id="send-btn" disabled>Enviar</button>
+    <div class="status" id="status"></div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

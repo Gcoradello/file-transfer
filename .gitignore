@@ -1,0 +1,7 @@
+.venv/
+uploads/*
+!uploads/.gitkeep
+__pycache__/
+*.pyc
+*.log
+.server.pid
